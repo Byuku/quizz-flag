@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Flag Guess</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <h1>Guess the flag</h1>
+
+        <div id="loading" class="message">Loading flags…</div>
+
+        <div id="error" hidden>
+            <p class="message error" id="error-text">Could not load the flags.</p>
+            <button class="action" id="retry" type="button">Retry</button>
+        </div>
+
+        <div id="game" hidden>
+            <div class="stats">
+                <span>Round <strong id="round">0</strong></span>
+                <span>Score <strong id="score">0</strong></span>
+            </div>
+            <div class="flag-box"><img id="flag" alt="Flag of a country to guess"></div>
+            <div class="answers" id="answers"></div>
+            <button class="action" id="next" type="button" hidden>Next</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
