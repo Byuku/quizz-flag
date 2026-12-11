@@ -4,6 +4,8 @@ A mini quiz to learn country flags.
 
 Claude built this project. I supervised the work.
 
+<img width="491" height="603" alt="Capture d’écran 2026-12-09 à 14 15 44" src="https://github.com/user-attachments/assets/62ef3f71-dbc6-4be3-8ef5-ca9e56ee0fcc" />
+
 ## How the game works
 
 The game shows a flag. The flag comes from the `countriesnow.space` API.
